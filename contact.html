@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - NeuroNur Research Initiative</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/NNlogo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <img src="images/NNlogo.jpg" alt="NeuroNur Logo" class="logo"> 
+            <h1 class="full-title">NeuroNur</h1>
+        </div>
+        <div class="navbar-right">
+            <div class="nav-items">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="work.html">Our Work</a>
+                <a href="team.html">Our Team</a>
+                <a href="involved.html">Get Involved</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-dropdown">
+                <button class="dropdown-toggle">More ▼</button>
+                <div class="dropdown-menu">
+                    <!-- Items will be moved here dynamically -->
+                </div>
+            </div>
+        </div>
+        <div class="navbar-footer">
+            <p class="navbar-copyright">© 2025 NeuroNur</p>
+            <a href="https://www.linkedin.com/company/neuronur-research-initiative/posts/?feedView=all" target="_blank" rel="noopener" class="navbar-linkedin-link" aria-label="NeuroNur on LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: middle; margin-right: 4px;">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.026-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.001 3.6 4.601v5.595z"/>
+                </svg>
+                LinkedIn
+            </a>
+        </div>
+    </nav>
+    <main>
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <h2>Contact</h2>
+            <p>Questions? Reach out to: <a href="mailto:team@neuronur.org">team@neuronur.org</a></p>
+            
+            <form>
+                <label for="name">Name:</label>
+                <input id="name" type="text" name="name" required>
+                <label for="email">Email:</label>
+                <input id="email" type="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="success-message" style="display: none; color: green; margin-top: 10px;">
+                Thank you! Your message has been sent successfully.
+            </div>
+            <div id="error-message" style="display: none; color: red; margin-top: 10px;">
+                Sorry, there was an error sending your message. Please try again.
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2025 NeuroNur</p>
+        <a href="https://www.linkedin.com/company/neuronur-research-initiative/posts/?feedView=all" target="_blank" rel="noopener" class="linkedin-link" aria-label="NeuroNur on LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: middle; margin-right: 6px;">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.026-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.001 3.6 4.601v5.595z"/>
+            </svg>
+            Connect on LinkedIn
+        </a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
